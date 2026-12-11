@@ -12,5 +12,4 @@ https://github.com/audiohacking/ltx.cpp
 ### SA3.cpp
 https://github.com/betweentwomidnights/sa3.cpp
 
-### CAD0
-Upstream repository not yet verified. Do not publish a guessed URL.
+
