@@ -1,0 +1,9 @@
+Shrishti AI Document Analysis Test
+
+Shrishti AI is a locally running artificial intelligence assistant.
+
+Its primary language model is Lemon 1B.
+
+It supports document extraction for PDF, DOCX, TXT, CSV and XLSX files.
+
+The purpose of this test is to verify whether Lemon 1B can read a document and answer questions based on its contents.

@@ -1,0 +1,16 @@
+*.gguf
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.exe
+*.dll
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+venv/
+env/
+node_modules/
+.git/

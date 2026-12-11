@@ -1,0 +1,872 @@
+[
+  {
+    "symbol": "KALYANKJIL.NS",
+    "quantity": 1.0,
+    "average_price": 663.75,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BOSCHLTD.NS",
+    "quantity": 1.0,
+    "average_price": 44085.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "INDRAMEDCO.NS",
+    "quantity": 7.0,
+    "average_price": 299.8,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IGL.NS",
+    "quantity": 15.0,
+    "average_price": 141.71,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VEDL.NS",
+    "quantity": 15.0,
+    "average_price": 226.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ABFRL.NS",
+    "quantity": 34.0,
+    "average_price": 44.82999999999999,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JSWSTEEL.NS",
+    "quantity": 2.0,
+    "average_price": 1216.3,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BANKINDIA.NS",
+    "quantity": 1.0,
+    "average_price": 132.36,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BANKBARODA.NS",
+    "quantity": 1.0,
+    "average_price": 230.4,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "POWERINDIA.NS",
+    "quantity": 1.0,
+    "average_price": 26300.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VAML.NS",
+    "quantity": 31.0,
+    "average_price": 345.23709677419356,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VISL.NS",
+    "quantity": 1.0,
+    "average_price": 29.35,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HINDCOPPER.NS",
+    "quantity": 1.0,
+    "average_price": 458.45,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HINDZINC.NS",
+    "quantity": 1.0,
+    "average_price": 540.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HINDPETRO.NS",
+    "quantity": 1.0,
+    "average_price": 346.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ONGC.NS",
+    "quantity": 2.0,
+    "average_price": 222.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HINDMOTORS.BO",
+    "quantity": 18.0,
+    "average_price": 13.93,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HCC.NS",
+    "quantity": 17.0,
+    "average_price": 19.43,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JSWCEMENT.NS",
+    "quantity": 4.0,
+    "average_price": 114.71,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NSE.BO",
+    "quantity": 3.0,
+    "average_price": 2188.3,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BSE.NS",
+    "quantity": 6.0,
+    "average_price": 3765.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "GROWW.NS",
+    "quantity": 22.0,
+    "average_price": 220.89,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BAJAJFINSV.NS",
+    "quantity": 2.0,
+    "average_price": 1885.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TCS.NS",
+    "quantity": 4.0,
+    "average_price": 2342.7,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TATACHEM.NS",
+    "quantity": 9.0,
+    "average_price": 650.05,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MRF.NS",
+    "quantity": 1.0,
+    "average_price": 129190.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "quantity": 2.0,
+    "average_price": 728.85,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "quantity": 1.0,
+    "average_price": 1397.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "AXISBANK.NS",
+    "quantity": 1.0,
+    "average_price": 1290.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SBIN.NS",
+    "quantity": 1.0,
+    "average_price": 962.6,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BHARTIARTL.NS",
+    "quantity": 1.0,
+    "average_price": 1905.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "RELIANCE.NS",
+    "quantity": 2.0,
+    "average_price": 1211.2,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "quantity": 1.0,
+    "average_price": 447.4,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "KAMDHENU.NS",
+    "quantity": 35.0,
+    "average_price": 38.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "KAMOPAINTS.NS",
+    "quantity": 24.0,
+    "average_price": 4.01,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HATHWAY.NS",
+    "quantity": 19.0,
+    "average_price": 9.95,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "DISHTV.NS",
+    "quantity": 15.0,
+    "average_price": 2.13,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "AKSHOPTFBR.BO",
+    "quantity": 13.0,
+    "average_price": 7.39,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SEPC.NS",
+    "quantity": 14.0,
+    "average_price": 5.28,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "UNITECH.NS",
+    "quantity": 16.0,
+    "average_price": 3.93,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "EBIX.BO",
+    "quantity": 20.0,
+    "average_price": 16.19,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "CCAVENUE.NS",
+    "quantity": 15.0,
+    "average_price": 138.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "YESBANK.NS",
+    "quantity": 68.0,
+    "average_price": 17.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SPICEJET.BO",
+    "quantity": 69.0,
+    "average_price": 8.57,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TRIDENT.NS",
+    "quantity": 35.0,
+    "average_price": 22.27,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VAISHALI.NS",
+    "quantity": 34.0,
+    "average_price": 7.809999999999999,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "AHCL.NS",
+    "quantity": 35.0,
+    "average_price": 26.850000000000005,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NETWORK18.NS",
+    "quantity": 35.0,
+    "average_price": 26.46,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ZEEMEDIA.BO",
+    "quantity": 36.0,
+    "average_price": 7.09,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MIRZAINT.NS",
+    "quantity": 36.0,
+    "average_price": 28.059999999999995,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "RTNPOWER.NS",
+    "quantity": 36.0,
+    "average_price": 6.54,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "RTNINDIA.NS",
+    "quantity": 36.0,
+    "average_price": 25.440000000000005,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SUZLON.NS",
+    "quantity": 36.0,
+    "average_price": 42.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JINDWORLD.NS",
+    "quantity": 35.0,
+    "average_price": 41.92,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ALOKINDS.NS",
+    "quantity": 35.0,
+    "average_price": 8.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "KWIL.NS",
+    "quantity": 152.0,
+    "average_price": 38.699999999999996,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IOB.NS",
+    "quantity": 151.0,
+    "average_price": 30.99,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VOGL.NS",
+    "quantity": 169.0,
+    "average_price": 30.61449704142012,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MONEYVIEW.NS",
+    "quantity": 154.0,
+    "average_price": 59.599999999999994,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "FCL.NS",
+    "quantity": 152.0,
+    "average_price": 57.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "FEDDERSHOL.BO",
+    "quantity": 133.0,
+    "average_price": 60.29,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "UJJIVANSFB.NS",
+    "quantity": 71.0,
+    "average_price": 63.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "UGARSUGAR.NS",
+    "quantity": 69.0,
+    "average_price": 55.98,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "EMAMILTD.NS",
+    "quantity": 2.0,
+    "average_price": 376.15,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "EMAMIPAP.NS",
+    "quantity": 170.0,
+    "average_price": 121.47999999999999,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "EMAMIREAL.BO",
+    "quantity": 154.0,
+    "average_price": 67.51,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SBC.NS",
+    "quantity": 66.0,
+    "average_price": 63.33,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NORBTEAEXP.NS",
+    "quantity": 64.0,
+    "average_price": 59.67,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ANNAPURNA.NS",
+    "quantity": 62.0,
+    "average_price": 121.06,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NIVABUPA.BO",
+    "quantity": 161.0,
+    "average_price": 75.92,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NMDC.NS",
+    "quantity": 158.0,
+    "average_price": 71.69,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NSLNISP.NS",
+    "quantity": 163.0,
+    "average_price": 40.24,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IRFC.NS",
+    "quantity": 124.0,
+    "average_price": 80.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IFCI.NS",
+    "quantity": 124.0,
+    "average_price": 66.99,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BAJAJHFL.NS",
+    "quantity": 59.0,
+    "average_price": 83.36,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BAJAJHIND.NS",
+    "quantity": 57.0,
+    "average_price": 21.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NIITLTD.NS",
+    "quantity": 62.0,
+    "average_price": 85.26000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "EMBDL.NS",
+    "quantity": 152.0,
+    "average_price": 55.16,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "LLOYDSENGG.NS",
+    "quantity": 154.0,
+    "average_price": 96.36999999999999,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "FILATEX.NS",
+    "quantity": 159.0,
+    "average_price": 106.63,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "GRMOVER.NS",
+    "quantity": 128.0,
+    "average_price": 94.61,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "GMRAIRPORT.NS",
+    "quantity": 164.0,
+    "average_price": 89.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JPPOWER.NS",
+    "quantity": 52.0,
+    "average_price": 14.97,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "RPOWER.NS",
+    "quantity": 52.0,
+    "average_price": 18.69,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "quantity": 51.0,
+    "average_price": 113.42,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "DELTACORP.NS",
+    "quantity": 51.0,
+    "average_price": 81.04000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JAICORPLTD.NS",
+    "quantity": 51.0,
+    "average_price": 91.97,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IREDA.NS",
+    "quantity": 152.0,
+    "average_price": 108.8,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IEX.BO",
+    "quantity": 153.0,
+    "average_price": 107.15,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SKYWAYS.NS",
+    "quantity": 153.0,
+    "average_price": 109.24000000000001,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SMCGLOBAL.NS",
+    "quantity": 153.0,
+    "average_price": 110.11000000000001,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PREMIERPOL.NS",
+    "quantity": 153.0,
+    "average_price": 111.50999999999999,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PRSMJOHNSN.NS",
+    "quantity": 152.0,
+    "average_price": 101.54,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SHIPROCKET.NS",
+    "quantity": 154.0,
+    "average_price": 129.91,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ASHOKA.NS",
+    "quantity": 152.0,
+    "average_price": 104.95,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NCC.NS",
+    "quantity": 153.0,
+    "average_price": 125.66,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BANDHANBNK.NS",
+    "quantity": 153.0,
+    "average_price": 167.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "UNIONBANK.NS",
+    "quantity": 153.0,
+    "average_price": 171.68,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "UCOBANK.NS",
+    "quantity": 152.0,
+    "average_price": 23.73,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "CENTRALBK.NS",
+    "quantity": 152.0,
+    "average_price": 30.880000000000003,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IDFCFIRSTB.NS",
+    "quantity": 152.0,
+    "average_price": 78.08,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IDBI.NS",
+    "quantity": 152.0,
+    "average_price": 84.12,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "LICI.NS",
+    "quantity": 33.0,
+    "average_price": 397.75,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "LICHSGFIN.NS",
+    "quantity": 31.0,
+    "average_price": 521.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "URBANCO.NS",
+    "quantity": 151.0,
+    "average_price": 158.12,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "AYE.NS",
+    "quantity": 152.0,
+    "average_price": 153.28,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HEROMOTORS.NS",
+    "quantity": 153.0,
+    "average_price": 149.24,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PINELABS.NS",
+    "quantity": 151.0,
+    "average_price": 165.04,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "OLAELEC.NS",
+    "quantity": 151.0,
+    "average_price": 34.99,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BALMLAWRIE.NS",
+    "quantity": 123.0,
+    "average_price": 159.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BLIL.NS",
+    "quantity": 51.0,
+    "average_price": 64.89,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MOTHERSON.NS",
+    "quantity": 153.0,
+    "average_price": 160.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MOBIKWIK.NS",
+    "quantity": 154.0,
+    "average_price": 228.60000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "POWERGRID.NS",
+    "quantity": 152.0,
+    "average_price": 250.45000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NHPC.NS",
+    "quantity": 153.0,
+    "average_price": 71.44,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NTPC.NS",
+    "quantity": 151.0,
+    "average_price": 315.15000000000003,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "NTPCGREEN.NS",
+    "quantity": 152.0,
+    "average_price": 89.81999999999998,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SAIL.NS",
+    "quantity": 152.0,
+    "average_price": 170.95000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BHEL.NS",
+    "quantity": 151.0,
+    "average_price": 434.6,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "BEL.NS",
+    "quantity": 151.0,
+    "average_price": 376.84999999999997,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PWL.NS",
+    "quantity": 152.0,
+    "average_price": 133.63999999999996,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "MEESHO.NS",
+    "quantity": 152.0,
+    "average_price": 227.20000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SWIGGY.NS",
+    "quantity": 151.0,
+    "average_price": 234.3,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ETERNAL.NS",
+    "quantity": 153.0,
+    "average_price": 325.3,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "SENCO.NS",
+    "quantity": 152.0,
+    "average_price": 337.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PCJEWELLER.NS",
+    "quantity": 155.0,
+    "average_price": 16.28,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "VMM.NS",
+    "quantity": 152.0,
+    "average_price": 96.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "STYLEBAAZA.NS",
+    "quantity": 152.0,
+    "average_price": 399.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "quantity": 151.0,
+    "average_price": 1380.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "HCL-INSYS.BO",
+    "quantity": 1.0,
+    "average_price": 10.09,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "WIPRO.NS",
+    "quantity": 153.0,
+    "average_price": 184.4,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IOC.BO",
+    "quantity": 153.0,
+    "average_price": 130.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ADANIPOWER.NS",
+    "quantity": 154.0,
+    "average_price": 195.85000000000002,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "IDEA.NS",
+    "quantity": 152.0,
+    "average_price": 12.59,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JIOFIN.NS",
+    "quantity": 153.0,
+    "average_price": 216.25,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "CUPID.NS",
+    "quantity": 154.0,
+    "average_price": 353.70000000000005,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "DABUR.NS",
+    "quantity": 154.0,
+    "average_price": 385.0,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PNB.NS",
+    "quantity": 153.0,
+    "average_price": 116.30000000000001,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "PNBHOUSING.NS",
+    "quantity": 151.0,
+    "average_price": 1167.7,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ITC.NS",
+    "quantity": 152.0,
+    "average_price": 263.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "ITCHOTELS.NS",
+    "quantity": 151.0,
+    "average_price": 162.48,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TMCV.NS",
+    "quantity": 151.0,
+    "average_price": 421.05,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TMPV.NS",
+    "quantity": 151.0,
+    "average_price": 286.84999999999997,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "TATASTEEL.NS",
+    "quantity": 152.0,
+    "average_price": 175.5,
+    "multiplier": 1.0
+  },
+  {
+    "symbol": "JPL.NS",
+    "quantity": 151.0,
+    "average_price": 1421.4801324503312,
+    "multiplier": 1.0
+  }
+]
